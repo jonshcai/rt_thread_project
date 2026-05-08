@@ -1,0 +1,35 @@
+# Keil MDK-ARM build artifacts
+MDK-ARM/RiceBoard_RTT/
+MDK-ARM/DebugConfig/
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.map
+*.dep
+*.bak
+*.lnp
+*.iex
+*.tra
+
+# STM32CubeMX metadata
+.mxproject
+
+# IDE / Editor settings
+.vscode/
+*.uvguix.*
+*.uvoptx
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.txt
+新建 文本文档.txt
+
+# Batch scripts (build cleanup)
+keilkilll.bat
